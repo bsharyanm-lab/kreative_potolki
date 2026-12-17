@@ -1,12 +1,1936 @@
-<h1 class="hero-title">Натяжные потолки, теневые профили и трековое освещение</h1>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КРЕАТИВ ПОТОЛКИ — Натяжные потолки, теневые профили и трековое освещение в Ярославле</title>
+  <meta name="description" content="Установка натяжных потолков, теневых профилей, световых линий и магнитных треков в Ярославле. Бесплатный замер, монтаж без пыли, гарантия до 10 лет.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-white: #FFFFFF;
+      --bg-light: #F4F6F9;
+      --blue-deep: #0F2A5F;
+      --blue-deep-hover: #17387A;
+      --footer-bg: #0F172A;
+      --text-main: #111827;
+      --text-muted: #475569;
+      --orange: #F97316;
+      --orange-hover: #EA580C;
+      --border: #E2E8F0;
+      --danger: #DC2626;
+      --success: #16A34A;
+      --radius: 10px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 40px rgba(15, 42, 95, 0.14);
+      --transition: 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
 
-            <div class="hero-cta-group" style="margin-bottom: 24px;">
-              <button type="button" class="btn btn-lg btn-orange" data-open-modal="measure">
-                <span>Записаться на замер</span>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-              </button>
-              <a href="#calculator" class="btn btn-lg btn-outline">Рассчитать стоимость</a>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      color: var(--text-main);
+      background-color: var(--bg-white);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 32px;
+      }
+    }
+
+    /* Grid/Flex overflow protection */
+    .grid-safe > *, .flex-safe > * {
+      min-width: 0;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--transition), color var(--transition), border-color var(--transition), transform 0.12s ease, box-shadow var(--transition);
+      white-space: nowrap;
+      text-align: center;
+      user-select: none;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-lg {
+      min-height: 56px;
+      padding: 0 28px;
+      font-size: 16px;
+    }
+
+    .btn-orange {
+      background-color: var(--orange);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.25);
+    }
+
+    .btn-orange:hover {
+      background-color: var(--orange-hover);
+      box-shadow: 0 6px 20px rgba(234, 88, 12, 0.32);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: #CBD5E1;
+      color: var(--text-main);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--blue-deep);
+      color: var(--blue-deep);
+      background-color: #F8FAFC;
+    }
+
+    .btn-blue {
+      background-color: var(--blue-deep);
+      color: #FFFFFF;
+    }
+
+    .btn-blue:hover {
+      background-color: var(--blue-deep-hover);
+    }
+
+    .btn-white {
+      background-color: #FFFFFF;
+      color: var(--blue-deep);
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
+    }
+
+    .btn-white:hover {
+      background-color: #F8FAFC;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.2);
+    }
+
+    /* Section headings */
+    .section {
+      padding: 56px 0;
+    }
+
+    @media (min-width: 992px) {
+      .section {
+        padding: 80px 0;
+      }
+    }
+
+    .section-light {
+      background-color: var(--bg-light);
+    }
+
+    .section-header {
+      margin-bottom: 32px;
+      max-width: 680px;
+    }
+
+    .section-title {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 3.6vw, 36px);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .section-subtitle {
+      margin: 0;
+      font-size: 16px;
+      color: var(--text-muted);
+    }
+
+    /* =========================
+       BLOCK 1: STICKY HEADER
+       ========================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--blue-deep);
+    }
+
+    .brand-city {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-desktop a {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-main);
+      padding: 8px 2px;
+      transition: color var(--transition);
+      white-space: nowrap;
+    }
+
+    .nav-desktop a:hover {
+      color: var(--orange);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-phone {
+      display: none;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+      transition: color var(--transition);
+    }
+
+    .header-phone:hover {
+      color: var(--orange);
+    }
+
+    .header-callback-btn {
+      display: none;
+    }
+
+    .burger-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    @media (min-width: 640px) {
+      .header-phone {
+        display: inline-flex;
+        align-items: center;
+      }
+      .header-callback-btn {
+        display: inline-flex;
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .nav-desktop {
+        display: flex;
+      }
+      .burger-btn {
+        display: none;
+      }
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    .mobile-drawer.is-open {
+      pointer-events: auto;
+      visibility: visible;
+    }
+
+    .mobile-drawer-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.45);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .mobile-drawer.is-open .mobile-drawer-backdrop {
+      opacity: 1;
+    }
+
+    .mobile-drawer-panel {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: min(320px, 86vw);
+      height: 100%;
+      background: #FFFFFF;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transform: translateX(100%);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: -10px 0 30px rgba(15, 23, 42, 0.15);
+      overflow-y: auto;
+    }
+
+    .mobile-drawer.is-open .mobile-drawer-panel {
+      transform: translateX(0);
+    }
+
+    .mobile-drawer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 8px;
+    }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 50px;
+      padding: 0 12px;
+      border-radius: var(--radius);
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .mobile-nav-link:hover {
+      background-color: var(--bg-light);
+    }
+
+    .mobile-drawer-footer {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-phone-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--blue-deep);
+      background: var(--bg-light);
+      border-radius: var(--radius);
+    }
+
+    /* =========================
+       BLOCK 2: HERO + HIGHLIGHTED OFFER
+       ========================= */
+    .hero {
+      padding: 24px 0 36px;
+    }
+
+    @media (min-width: 992px) {
+      .hero {
+        padding: 36px 0 44px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 44px;
+      }
+    }
+
+    /* Prominent Offer Callout right at the top of Hero */
+    .hero-offer {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #FFF7ED 0%, #FFEDD5 100%);
+      border: 1.5px solid #FDBA74;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.12);
+    }
+
+    .hero-offer-badge {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background-color: var(--orange);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .hero-offer-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-main);
+      margin-bottom: 3px;
+    }
+
+    .hero-offer-title span {
+      color: #C2410C;
+    }
+
+    .hero-offer-sub {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.35;
+      color: #7C2D12;
+    }
+
+    .hero-title {
+      margin: 0 0 22px;
+      font-size: clamp(28px, 3.8vw, 42px);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+    }
+
+    .hero-benefits {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 540px) {
+      .hero-benefits {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px 18px;
+      }
+    }
+
+    .hero-benefit {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px;
+      border-radius: var(--radius);
+      background-color: var(--bg-light);
+    }
+
+    .hero-benefit-icon {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: #FFFFFF;
+      color: var(--blue-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-benefit-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .hero-benefit-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 480px) {
+      .hero-cta-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+
+    .hero-media {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      min-height: 340px;
+      background: linear-gradient(135deg, #E2E8F0 0%, #CBD5E1 100%);
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      min-height: 340px;
+      max-height: 480px;
+      object-fit: cover;
+    }
+
+    .img-fallback {
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      background: linear-gradient(135deg, #0F2A5F 0%, #1E3A8A 60%, #334155 100%);
+      color: rgba(255, 255, 255, 0.9);
+      gap: 10px;
+    }
+
+    .img-fallback-label {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .img-fallback-sub {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    /* Info Strip below Hero */
+    .hero-strip {
+      background-color: var(--blue-deep);
+      color: #FFFFFF;
+      padding: 16px 0;
+    }
+
+    .hero-strip-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .hero-strip-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .hero-strip-text {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .hero-strip-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: var(--radius);
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color var(--transition);
+    }
+
+    .hero-strip-link:hover {
+      background-color: rgba(255, 255, 255, 0.24);
+    }
+
+    /* =========================
+       BLOCK 3: CATALOG / DIRECTIONS
+       ========================= */
+    .directions-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 680px) {
+      .directions-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .direction-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    @media (min-width: 768px) {
+      .direction-card {
+        padding: 28px;
+      }
+    }
+
+    .direction-card:hover {
+      transform: translateY(-3px);
+      border-color: #CBD5E1;
+      box-shadow: var(--shadow-md);
+    }
+
+    .direction-title {
+      margin: 0 0 10px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .direction-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--blue-deep);
+      margin-bottom: 12px;
+    }
+
+    .direction-desc {
+      margin: 0 0 20px;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      flex-grow: 1;
+    }
+
+    /* =========================
+       BLOCK 4: SAFE INSTALL (BLUE)
+       ========================= */
+    .section-blue {
+      background-color: var(--blue-deep);
+      color: #FFFFFF;
+    }
+
+    .safe-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .safe-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 48px;
+      }
+    }
+
+    .section-blue .section-title {
+      color: #FFFFFF;
+    }
+
+    .safe-text {
+      margin: 0 0 24px;
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.6;
+    }
+
+    .safe-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 560px) {
+      .safe-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .safe-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: transform var(--transition), background-color var(--transition);
+    }
+
+    .safe-card:hover {
+      transform: translateY(-3px);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .safe-card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: rgba(249, 115, 22, 0.2);
+      color: #FDBA74;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .safe-card-title {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #FFFFFF;
+    }
+
+    .safe-card-desc {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.82);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* =========================
+       BLOCK 5: PRICES & SERVICES
+       ========================= */
+    .tariff-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 860px) {
+      .tariff-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .tariff-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .tariff-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .tariff-card.is-popular {
+      border: 2px solid var(--orange);
+      box-shadow: var(--shadow-md);
+    }
+
+    .popular-badge {
+      position: absolute;
+      top: -13px;
+      left: 24px;
+      background: var(--orange);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .tariff-name {
+      margin: 0 0 8px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .tariff-price {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--blue-deep);
+      margin-bottom: 12px;
+    }
+
+    .tariff-desc {
+      margin: 0 0 20px;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      flex-grow: 1;
+    }
+
+    .price-table-wrap {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-table-head {
+      padding: 18px 20px;
+      background: var(--bg-light);
+      border-bottom: 1px solid var(--border);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .price-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      font-size: 16px;
+    }
+
+    .price-row:last-child {
+      border-bottom: none;
+    }
+
+    .price-row-name {
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .price-row-val {
+      font-weight: 700;
+      color: var(--blue-deep);
+    }
+
+    .service-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-top: 16px;
+      padding: 18px 20px;
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .service-note svg {
+      flex-shrink: 0;
+      margin-top: 3px;
+      color: var(--blue-deep);
+    }
+
+    .service-note strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* =========================
+       BLOCK 6: CALCULATOR
+       ========================= */
+    .calc-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .calc-card {
+        padding: 32px;
+      }
+    }
+
+    .calc-counters {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 560px) {
+      .calc-counters {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 860px) {
+      .calc-counters {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .counter-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+
+    .counter-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .counter-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .counter-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--bg-light);
+      color: var(--text-main);
+      font-size: 22px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color var(--transition), transform 0.1s ease;
+    }
+
+    .counter-btn:hover {
+      background: #E2E8F0;
+    }
+
+    .counter-btn:active {
+      transform: scale(0.96);
+    }
+
+    .counter-val {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-main);
+      min-width: 48px;
+      text-align: center;
+    }
+
+    .calc-options {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 860px) {
+      .calc-options {
+        grid-template-columns: 1fr 1.35fr;
+      }
+    }
+
+    .option-group-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .pill-group {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 480px) {
+      .pill-group {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .pill-btn {
+      width: 100%;
+      min-height: 50px;
+      padding: 10px 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-main);
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--transition);
+      text-align: left;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--blue-deep);
+    }
+
+    .pill-btn.is-active {
+      background: var(--blue-deep);
+      border-color: var(--blue-deep);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .calc-bottom {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding-top: 24px;
+      border-top: 1px solid #CBD5E1;
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .calc-bottom {
+        grid-template-columns: 0.9fr 1.1fr;
+        align-items: center;
+      }
+    }
+
+    .calc-total-label {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .calc-total-sum {
+      font-size: clamp(30px, 4vw, 38px);
+      font-weight: 700;
+      color: var(--blue-deep);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .calc-total-note {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .calc-form-row {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .calc-form-inline {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        align-items: start;
+      }
+    }
+
+    /* Form Controls & Validation */
+    .field-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      width: 100%;
+    }
+
+    .input-field {
+      width: 100%;
+      min-height: 50px;
+      padding: 0 14px;
+      border-radius: var(--radius);
+      border: 1.5px solid #94A3B8;
+      background-color: #F8FAFC;
+      color: var(--text-main);
+      font-size: 16px;
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .input-field::placeholder {
+      color: #64748B;
+      opacity: 1;
+    }
+
+    .input-field:focus {
+      border-color: var(--blue-deep);
+      box-shadow: 0 0 0 3px rgba(15, 42, 95, 0.12);
+    }
+
+    .input-field.is-error {
+      border-color: var(--danger);
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.14);
+    }
+
+    .field-error {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--danger);
+      min-height: 18px;
+      display: none;
+    }
+
+    .field-error.is-visible {
+      display: block;
+    }
+
+    .consent-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .consent-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+      padding: 4px 6px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      transition: border-color var(--transition), background-color var(--transition);
+    }
+
+    .consent-label.is-error {
+      border-color: var(--danger);
+      background-color: rgba(220, 38, 38, 0.08);
+    }
+
+    .consent-checkbox {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--orange);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .policy-trigger {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      color: inherit;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    /* =========================
+       BLOCK 7: WORKS
+       ========================= */
+    .works-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .works-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .work-card {
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .work-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .work-media {
+      height: 220px;
+      background: var(--bg-light);
+      overflow: hidden;
+    }
+
+    .work-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .work-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .work-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background: var(--bg-light);
+      color: var(--blue-deep);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .work-title {
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .work-specs {
+      margin: 0 0 16px;
+      padding: 0;
+      list-style: none;
+      font-size: 15px;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-grow: 1;
+    }
+
+    .work-total {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--blue-deep);
+      margin-bottom: 14px;
+    }
+
+    /* =========================
+       BLOCK 8: REVIEWS
+       ========================= */
+    .reviews-top {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      justify-content: space-between;
+      align-items: flex-start;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-top {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .rating-summary {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .rating-score {
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--text-main);
+    }
+
+    .stars-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      color: #F59E0B;
+      margin-bottom: 4px;
+    }
+
+    .rating-caption {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .review-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .review-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--blue-deep);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .review-author {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .review-source {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text-main);
+      line-height: 1.55;
+    }
+
+    /* =========================
+       BLOCK 9: FINAL CTA BANNER
+       ========================= */
+    .cta-banner {
+      border-radius: 16px;
+      padding: 28px 20px;
+      background: linear-gradient(135deg, #F97316 0%, #EA580C 52%, #0F2A5F 100%);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-lg);
+    }
+
+    @media (min-width: 768px) {
+      .cta-banner {
+        padding: 44px 40px;
+      }
+    }
+
+    .cta-banner-title {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 3.4vw, 34px);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .cta-banner-sub {
+      margin: 0 0 24px;
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.94);
+      max-width: 680px;
+    }
+
+    .cta-banner-fields {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    @media (min-width: 820px) {
+      .cta-banner-fields {
+        grid-template-columns: repeat(3, 1fr) auto;
+        align-items: start;
+      }
+    }
+
+    .cta-banner .consent-label {
+      color: rgba(255, 255, 255, 0.94);
+    }
+
+    .cta-banner .consent-label.is-error {
+      background-color: rgba(255, 255, 255, 0.16);
+      border-color: #FECACA;
+    }
+
+    .cta-banner .field-error {
+      color: #FEF2F2;
+      background: rgba(185, 28, 28, 0.85);
+      padding: 2px 8px;
+      border-radius: 4px;
+      align-self: flex-start;
+    }
+
+    .security-note {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: 8px;
+    }
+
+    /* =========================
+       BLOCK 10: FAQ ACCORDION
+       ========================= */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 860px;
+    }
+
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      min-height: 60px;
+      padding: 16px 20px;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      color: var(--blue-deep);
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.is-open .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease;
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-content {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      margin: 0;
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* =========================
+       BLOCK 11: FOOTER
+       ========================= */
+    .site-footer {
+      background-color: var(--footer-bg);
+      color: #E2E8F0;
+      padding: 52px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 640px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 1.3fr 0.8fr 0.9fr 1.2fr;
+      }
+    }
+
+    .footer-brand {
+      font-size: 19px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .footer-desc {
+      margin: 0;
+      font-size: 15px;
+      color: #94A3B8;
+      line-height: 1.6;
+    }
+
+    .footer-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #FFFFFF;
+      margin: 0 0 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 15px;
+      color: #CBD5E1;
+    }
+
+    .footer-links a:hover {
+      color: var(--orange);
+    }
+
+    .footer-phone {
+      display: inline-block;
+      font-size: 21px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .footer-phone:hover {
+      color: var(--orange);
+    }
+
+    .footer-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-footer-dark {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      justify-content: flex-start;
+    }
+
+    .btn-footer-dark:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: space-between;
+      font-size: 14px;
+      color: #94A3B8;
+    }
+
+    @media (min-width: 640px) {
+      .footer-bottom {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    /* =========================
+       MODALS, TOAST & COOKIE
+       ========================= */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal.is-open {
+      display: flex;
+    }
+
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.58);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-dialog {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 460px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #FFFFFF;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 0.22s ease-out;
+    }
+
+    @keyframes modalIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .modal-close {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .modal-context {
+      display: none;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--bg-light);
+      border-left: 3px solid var(--orange);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--blue-deep);
+      margin-bottom: 16px;
+    }
+
+    .modal-context.is-visible {
+      display: block;
+    }
+
+    .modal-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .modal-lock {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translate(-50%, -20px);
+      z-index: 200;
+      background: var(--blue-deep);
+      color: #FFFFFF;
+      padding: 14px 20px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      max-width: calc(100vw - 32px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Cookie Banner */
+    .cookie-banner {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 100;
+      max-width: 370px;
+      width: calc(100vw - 32px);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cookie-banner.is-visible {
+      display: flex;
+    }
+
+    .cookie-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .cookie-btn {
+      min-height: 44px;
+      padding: 0 16px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BLOCK 1: STICKY HEADER -->
+  <header class="site-header">
+    <div class="container header-inner flex-safe">
+      <a href="#" class="brand" aria-label="КРЕАТИВ ПОТОЛКИ, Ярославль">
+        <span class="brand-name">КРЕАТИВ ПОТОЛКИ</span>
+        <span class="brand-city">Ярославль</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#works">Наши работы</a>
+        <a href="#prices">Услуги и цены</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79622067032" class="header-phone tabular">+7 (962) 206-70-32</a>
+        <button type="button" class="btn btn-orange header-callback-btn" data-open-modal="callback">Перезвоните мне</button>
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-label="Мобильное меню">
+      <div class="mobile-drawer-top">
+        <div class="brand">
+          <span class="brand-name">КРЕАТИВ ПОТОЛКИ</span>
+          <span class="brand-city">Ярославль</span>
+        </div>
+        <button type="button" class="modal-close" id="drawerClose" aria-label="Закрыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <a href="#catalog" class="mobile-nav-link">Каталог</a>
+      <a href="#works" class="mobile-nav-link">Наши работы</a>
+      <a href="#prices" class="mobile-nav-link">Услуги и цены</a>
+      <a href="#reviews" class="mobile-nav-link">Отзывы</a>
+      <a href="#contacts" class="mobile-nav-link">Контакты</a>
+
+      <div class="mobile-drawer-footer">
+        <a href="tel:+79622067032" class="mobile-phone-link tabular">+7 (962) 206-70-32</a>
+        <button type="button" class="btn btn-orange" data-open-modal="callback">Перезвоните мне</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- BLOCK 2: HERO WITH HIGHLIGHTED OFFER -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid grid-safe">
+          <div>
+            <div class="hero-offer">
+              <div class="hero-offer-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                  <rect x="2" y="7" width="20" height="5"></rect>
+                  <line x1="12" y1="22" x2="12" y2="7"></line>
+                  <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                  <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="hero-offer-title">Бесплатный замер + <span>подарочный сертификат до 3 000 ₽</span></div>
+                <div class="hero-offer-sub">Приедем с чемоданом образцов (профили, каталоги полотен и светильники)</div>
+              </div>
             </div>
+
+            <h1 class="hero-title">Натяжные потолки, теневые профили и трековое освещение</h1>
 
             <div class="hero-benefits grid-safe">
               <div class="hero-benefit">
@@ -68,4 +1992,1225 @@
                 </div>
               </div>
             </div>
+
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-lg btn-orange" data-open-modal="measure">
+                <span>Записаться на замер</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+              <a href="#calculator" class="btn btn-lg btn-outline">Рассчитать стоимость</a>
+            </div>
           </div>
+
+          <div class="hero-media">
+            <img src="hero.jpg" alt="Современный натяжной потолок в интерьере" onerror="this.outerHTML='<div class=&quot;img-fallback&quot;><svg width=&quot;44&quot; height=&quot;44&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.6&quot;><rect x=&quot;3&quot; y=&quot;3&quot; width=&quot;18&quot; height=&quot;18&quot; rx=&quot;2&quot;/><path d=&quot;M3 15l5-5 4 4 3-3 6 6&quot;/></svg><span class=&quot;img-fallback-label&quot;>КРЕАТИВ ПОТОЛКИ</span><span class=&quot;img-fallback-sub&quot;>Архитектурные потолки и трековый свет</span></div>'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thin Trust Strip below Hero -->
+    <div class="hero-strip">
+      <div class="container hero-strip-inner flex-safe">
+        <div class="hero-strip-text">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:#FDBA74;">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span>Официальный договор • Внутренняя рассрочка 0% без банков • Светильники и ленты по себестоимости</span>
+        </div>
+        <button type="button" class="hero-strip-link" data-open-modal="measure">
+          <span>Получить сертификат</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- BLOCK 3: CATALOG / DIRECTIONS -->
+    <section class="section reveal" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Каталог потолков</h2>
+          <p class="section-subtitle">Основные направления монтажа потолочных систем и звукоизоляции — образцы полотен и профилей привезём на замер.</p>
+        </div>
+
+        <div class="directions-grid grid-safe">
+          <div class="direction-card">
+            <h3 class="direction-title">Матовые и сатиновые потолки ПВХ</h3>
+            <div class="direction-price tabular">от 650 ₽ / м² с монтажом</div>
+            <p class="direction-desc">Ровная поверхность без запаха и бликов, подходит для любых жилых комнат.</p>
+            <button type="button" class="btn btn-orange" data-open-modal="measure" data-context="Направление: Матовые и сатиновые потолки ПВХ (от 650 ₽ / м² с монтажом)">Записаться на замер</button>
+          </div>
+
+          <div class="direction-card">
+            <h3 class="direction-title">Теневой профиль (ПВХ и алюминий)</h3>
+            <div class="direction-price tabular">от 700 ₽ / м.п.</div>
+            <p class="direction-desc">Чёткий ровный зазор по периметру без пластиковой вставки, эффект парящего потолка.</p>
+            <button type="button" class="btn btn-orange" data-open-modal="measure" data-context="Направление: Теневой профиль (ПВХ и алюминий) (от 700 ₽ / м.п.)">Записаться на замер</button>
+          </div>
+
+          <div class="direction-card">
+            <h3 class="direction-title">Световые линии и магнитные треки</h3>
+            <div class="direction-price tabular">от 2 700 ₽ / м.п.</div>
+            <p class="direction-desc">Современное основное и зонирующее освещение, светильники и ленты привозим по себестоимости.</p>
+            <button type="button" class="btn btn-orange" data-open-modal="measure" data-context="Направление: Световые линии и магнитные треки (от 2 700 ₽ / м.п.)">Записаться на замер</button>
+          </div>
+
+          <div class="direction-card">
+            <h3 class="direction-title">Тихие стены — звукоизоляция</h3>
+            <div class="direction-price tabular">расчёт после замера</div>
+            <p class="direction-desc">Снижение бытового и ударного шума от соседей, чистый монтаж без пыли.</p>
+            <button type="button" class="btn btn-orange" data-open-modal="measure" data-context="Направление: Тихие стены — звукоизоляция (расчёт после замера)">Записаться на замер</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 4: CONTRAST BLUE SECTION -->
+    <section class="section section-blue reveal">
+      <div class="container">
+        <div class="safe-grid grid-safe">
+          <div>
+            <h2 class="section-title">Безопасный монтаж с гарантией</h2>
+            <p class="safe-text">Устанавливаем потолки на любом этапе ремонта — в том числе при поклеенных обоях и готовом поле. Работаем аккуратно, без строительного мусора и скрытых доплат.</p>
+            <button type="button" class="btn btn-lg btn-orange" data-open-modal="measure">
+              <span>Вызвать замерщика</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+
+          <div class="safe-cards grid-safe">
+            <div class="safe-card">
+              <div class="safe-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <div class="safe-card-title">Профессиональный инструмент</div>
+              <p class="safe-card-desc">Безопасное оборудование и перфораторы с пылесборниками.</p>
+            </div>
+
+            <div class="safe-card">
+              <div class="safe-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <div class="safe-card-title">Идеальная геометрия</div>
+              <p class="safe-card-desc">Ровные углы, аккуратные стыки и чёткий теневой зазор.</p>
+            </div>
+
+            <div class="safe-card">
+              <div class="safe-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              </div>
+              <div class="safe-card-title">Цена не меняется</div>
+              <p class="safe-card-desc">Фиксируем итоговую смету в договоре до начала работ.</p>
+            </div>
+
+            <div class="safe-card">
+              <div class="safe-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+              </div>
+              <div class="safe-card-title">Рассрочка 0%</div>
+              <p class="safe-card-desc">Внутренняя беспроцентная рассрочка без банков и скрытых комиссий.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 5: PRICES & SERVICES -->
+    <section class="section reveal" id="prices">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Цены и услуги</h2>
+          <p class="section-subtitle">Прозрачные тарифы и подробный прайс-лист без скрытых позиций.</p>
+        </div>
+
+        <div class="tariff-grid grid-safe">
+          <div class="tariff-card">
+            <h3 class="tariff-name">Стандарт ПВХ</h3>
+            <div class="tariff-price tabular">от 650 ₽ / м²</div>
+            <p class="tariff-desc">Полотно + монтаж, классическая вставка, срок от 3–4 часов.</p>
+            <button type="button" class="btn btn-outline" data-select-tariff="pvc-standard">Рассчитать этот вариант</button>
+          </div>
+
+          <div class="tariff-card is-popular">
+            <span class="popular-badge">Популярный выбор</span>
+            <h3 class="tariff-name">Теневой профиль</h3>
+            <div class="tariff-price tabular">от 700 ₽ / м.п.</div>
+            <p class="tariff-desc">Чёткий чёрный зазор по периметру без маскировочной ленты, эффект парящего потолка.</p>
+            <button type="button" class="btn btn-orange" data-select-tariff="shadow-pvc">Рассчитать этот вариант</button>
+          </div>
+
+          <div class="tariff-card">
+            <h3 class="tariff-name">Световые линии и треки</h3>
+            <div class="tariff-price tabular">от 2 700 ₽ / м.п.</div>
+            <p class="tariff-desc">Встроенные магнитные треки и световые линии, светильники и ленты привозим по себестоимости.</p>
+            <button type="button" class="btn btn-outline" data-select-tariff="lines-track">Рассчитать этот вариант</button>
+          </div>
+        </div>
+
+        <div class="price-table-wrap" id="services">
+          <div class="price-table-head">Прайс-лист на основные работы и комплектующие</div>
+          <div class="price-row">
+            <span class="price-row-name">Полотно ПВХ</span>
+            <span class="price-row-val tabular">от 200 ₽ / м²</span>
+          </div>
+          <div class="price-row">
+            <span class="price-row-name">Монтаж потолка</span>
+            <span class="price-row-val tabular">от 450 ₽ / м²</span>
+          </div>
+          <div class="price-row">
+            <span class="price-row-name">Теневой ПВХ профиль</span>
+            <span class="price-row-val tabular">от 700 ₽ / м.п.</span>
+          </div>
+          <div class="price-row">
+            <span class="price-row-name">Теневой алюминиевый профиль</span>
+            <span class="price-row-val tabular">от 1 300 ₽ / м.п.</span>
+          </div>
+          <div class="price-row">
+            <span class="price-row-name">Световые линии</span>
+            <span class="price-row-val tabular">от 2 700 ₽ / м.п.</span>
+          </div>
+          <div class="price-row">
+            <span class="price-row-name">Установка и подключение светильников</span>
+            <span class="price-row-val tabular">от 600 ₽ / шт.</span>
+          </div>
+          <div class="price-row">
+            <span class="price-row-name">Установка магнитных трековых систем</span>
+            <span class="price-row-val tabular">от 2 700 ₽ / м.п.</span>
+          </div>
+        </div>
+
+        <div class="service-note">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+          <span><strong>Дополнительно:</strong> выполняем монтаж «Тихих стен» (звукоизоляция квартир), подбираем и привозим светильники, светодиодные ленты и блоки по себестоимости, а также рекомендуем проверенных партнёров по дверям, ремонту и дизайн-проектам.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 6: CALCULATOR -->
+    <section class="section reveal" id="calculator" style="padding-top: 0;">
+      <div class="container">
+        <div class="calc-card">
+          <div class="section-header" style="margin-bottom: 24px;">
+            <h2 class="section-title">Рассчитайте стоимость потолка за 1 минуту</h2>
+          </div>
+
+          <div class="calc-counters grid-safe">
+            <div class="counter-box">
+              <span class="counter-label">Площадь, м²</span>
+              <div class="counter-controls">
+                <button type="button" class="counter-btn" data-counter="area" data-step="-1" aria-label="Уменьшить площадь">−</button>
+                <span class="counter-val tabular" id="calcAreaVal">18</span>
+                <button type="button" class="counter-btn" data-counter="area" data-step="1" aria-label="Увеличить площадь">+</button>
+              </div>
+            </div>
+
+            <div class="counter-box">
+              <span class="counter-label">Светильники, шт</span>
+              <div class="counter-controls">
+                <button type="button" class="counter-btn" data-counter="lights" data-step="-1" aria-label="Уменьшить количество светильников">−</button>
+                <span class="counter-val tabular" id="calcLightsVal">6</span>
+                <button type="button" class="counter-btn" data-counter="lights" data-step="1" aria-label="Увеличить количество светильников">+</button>
+              </div>
+            </div>
+
+            <div class="counter-box">
+              <span class="counter-label">Магнитный трек, м.п.</span>
+              <div class="counter-controls">
+                <button type="button" class="counter-btn" data-counter="track" data-step="-1" aria-label="Уменьшить длину магнитного трека">−</button>
+                <span class="counter-val tabular" id="calcTrackVal">0</span>
+                <button type="button" class="counter-btn" data-counter="track" data-step="1" aria-label="Увеличить длину магнитного трека">+</button>
+              </div>
+            </div>
+
+            <div class="counter-box">
+              <span class="counter-label">Световые линии, м.п.</span>
+              <div class="counter-controls">
+                <button type="button" class="counter-btn" data-counter="lightLines" data-step="-1" aria-label="Уменьшить длину световых линий">−</button>
+                <span class="counter-val tabular" id="calcLightLinesVal">0</span>
+                <button type="button" class="counter-btn" data-counter="lightLines" data-step="1" aria-label="Увеличить длину световых линий">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-options grid-safe">
+            <div>
+              <div class="option-group-title">Материал</div>
+              <div class="pill-group">
+                <button type="button" class="pill-btn is-active" data-calc-material="matte">Матовый ПВХ (650 ₽/м²)</button>
+                <button type="button" class="pill-btn" data-calc-material="satin_gloss">Сатиновый / глянцевый ПВХ (700 ₽/м²)</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="option-group-title">Профиль <span class="tabular" id="calcPerimeterHint" style="color:var(--text-muted);font-weight:400;">(периметр ~ 17 м.п.)</span></div>
+              <div class="pill-group">
+                <button type="button" class="pill-btn is-active" data-calc-profile="standard">Стандарт (0 ₽)</button>
+                <button type="button" class="pill-btn" data-calc-profile="shadow_pvc">Теневой ПВХ (700 ₽/м.п.)</button>
+                <button type="button" class="pill-btn" data-calc-profile="shadow_alu">Теневой алюминий (1 300 ₽/м.п.)</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="calc-bottom grid-safe" id="calcForm" novalidate>
+            <div>
+              <div class="calc-total-label">Предварительная стоимость:</div>
+              <div class="calc-total-sum tabular" id="calcTotalSum">15 300 ₽</div>
+              <p class="calc-total-note">Предварительный расчёт, точную смету составим на бесплатном замере</p>
+            </div>
+
+            <div class="calc-form-row">
+              <div class="calc-form-inline">
+                <div class="field-wrap">
+                  <input type="tel" class="input-field js-phone-input" id="calcPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel" aria-label="Номер телефона">
+                  <span class="field-error">Введите полный номер телефона</span>
+                </div>
+                <button type="submit" class="btn btn-lg btn-orange">
+                  <span>Отправить расчёт в ВК</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+              </div>
+
+              <div class="consent-wrap">
+                <label class="consent-label">
+                  <input type="checkbox" class="consent-checkbox js-consent-input">
+                  <span>Соглашаюсь с <button type="button" class="policy-trigger" data-open-policy>условиями обработки персональных данных</button></span>
+                </label>
+                <span class="field-error">Подтвердите согласие на обработку данных</span>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 7: COMPLETED WORKS -->
+    <section class="section section-light reveal" id="works">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Фото выполненных работ</h2>
+          <p class="section-subtitle">Реальные объекты с указанием конфигурации и ориентировочной стоимости.</p>
+        </div>
+
+        <div class="works-grid grid-safe">
+          <article class="work-card">
+            <div class="work-media">
+              <img src="work1.jpg" alt="Кухня-гостиная 24 м² — магнитный трек и теневой зазор" onerror="this.outerHTML='<div class=&quot;img-fallback&quot;><svg width=&quot;34&quot; height=&quot;34&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.6&quot;><rect x=&quot;3&quot; y=&quot;3&quot; width=&quot;18&quot; height=&quot;18&quot; rx=&quot;2&quot;/><path d=&quot;M3 15l5-5 4 4 3-3 6 6&quot;/></svg><span class=&quot;img-fallback-label&quot;>Кухня-гостиная • 24 м²</span><span class=&quot;img-fallback-sub&quot;>Теневой профиль и трек</span></div>'">
+            </div>
+            <div class="work-body">
+              <span class="work-tag">Теневой профиль и трек</span>
+              <h3 class="work-title">Кухня-гостиная 24 м² — магнитный трек и теневой зазор</h3>
+              <ul class="work-specs">
+                <li>Площадь: 24 м²</li>
+                <li>Профиль: теневой алюминиевый</li>
+                <li>Свет: магнитный трек 4 м</li>
+              </ul>
+              <div class="work-total tabular">Ориентировочно: 38 400 ₽</div>
+              <button type="button" class="btn btn-outline" data-open-modal="measure" data-context="Проект: Кухня-гостиная 24 м² — магнитный трек и теневой зазор">Хочу такой же</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="work2.jpg" alt="Спальня 16 м² — ниша под карниз с подсветкой" onerror="this.outerHTML='<div class=&quot;img-fallback&quot;><svg width=&quot;34&quot; height=&quot;34&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.6&quot;><rect x=&quot;3&quot; y=&quot;3&quot; width=&quot;18&quot; height=&quot;18&quot; rx=&quot;2&quot;/><path d=&quot;M3 15l5-5 4 4 3-3 6 6&quot;/></svg><span class=&quot;img-fallback-label&quot;>Спальня • 16 м²</span><span class=&quot;img-fallback-sub&quot;>Скрытый карниз</span></div>'">
+            </div>
+            <div class="work-body">
+              <span class="work-tag">Скрытый карниз</span>
+              <h3 class="work-title">Спальня 16 м² — ниша под карниз с подсветкой</h3>
+              <ul class="work-specs">
+                <li>Площадь: 16 м²</li>
+                <li>Полотно: матовый ПВХ</li>
+                <li>Свет: скрытый карниз с LED-подсветкой</li>
+              </ul>
+              <div class="work-total tabular">Ориентировочно: 16 800 ₽</div>
+              <button type="button" class="btn btn-outline" data-open-modal="measure" data-context="Проект: Спальня 16 м² — ниша под карниз с подсветкой">Хочу такой же</button>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="work3.jpg" alt="Гостиная и коридор 22 м² — встроенные световые линии" onerror="this.outerHTML='<div class=&quot;img-fallback&quot;><svg width=&quot;34&quot; height=&quot;34&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.6&quot;><rect x=&quot;3&quot; y=&quot;3&quot; width=&quot;18&quot; height=&quot;18&quot; rx=&quot;2&quot;/><path d=&quot;M3 15l5-5 4 4 3-3 6 6&quot;/></svg><span class=&quot;img-fallback-label&quot;>Гостиная и коридор • 22 м²</span><span class=&quot;img-fallback-sub&quot;>Световые линии</span></div>'">
+            </div>
+            <div class="work-body">
+              <span class="work-tag">Световые линии</span>
+              <h3 class="work-title">Гостиная и коридор 22 м² — встроенные световые линии</h3>
+              <ul class="work-specs">
+                <li>Площадь: 22 м²</li>
+                <li>Полотно: сатиновый ПВХ</li>
+                <li>Свет: параллельные световые линии</li>
+              </ul>
+              <div class="work-total tabular">Ориентировочно: 29 500 ₽</div>
+              <button type="button" class="btn btn-outline" data-open-modal="measure" data-context="Проект: Гостиная и коридор 22 м² — встроенные световые линии">Хочу такой же</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 8: REVIEWS -->
+    <section class="section reveal" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Отзывы клиентов</h2>
+        </div>
+
+        <div class="reviews-top flex-safe">
+          <div class="rating-summary">
+            <span class="rating-score tabular">5,0</span>
+            <div>
+              <div class="stars-row" aria-label="Рейтинг 5 из 5">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <div class="rating-caption">На основе 39 оценок и 32 отзывов на Яндекс Картах</div>
+            </div>
+          </div>
+
+          <a href="https://yandex.ru/maps/?text=Креатив+Потолки+Ярославль" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <span>Перейти на Яндекс Карты</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="reviews-grid grid-safe">
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar">АБ</div>
+              <div>
+                <div class="review-author">Артур Бестаев</div>
+                <div class="review-source">Яндекс Карты • Теневой потолок и свет</div>
+              </div>
+            </div>
+            <div class="stars-row" aria-label="5 звёзд">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="review-text">«Всё очень понравилось: общение, работа, отношение людей к клиентам — никогда не оставят в трудной или спорной ситуации».</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar">ВО</div>
+              <div>
+                <div class="review-author">Валерий О.</div>
+                <div class="review-source">Яндекс Карты • Потолки по проекту</div>
+              </div>
+            </div>
+            <div class="stars-row" aria-label="5 звёзд">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="review-text">«Мастера из компании КРЕАТИВ ПОТОЛКИ — настоящие профессионалы своего дела. Потолок сделали точь-в-точь по проекту без каких-либо отклонений. Цена приятная и не менялась даже после окончания работ».</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar">МА</div>
+              <div>
+                <div class="review-author">Марина Афанасьева</div>
+                <div class="review-source">Яндекс Карты • Монтаж за 3 дня</div>
+              </div>
+            </div>
+            <div class="stars-row" aria-label="5 звёзд">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="review-text">«Спасибо огромное Дмитрию! Быстро договорились, приехал грамотный замерщик, всё померил и рассказал, через 3 дня я уже с потолком — всё быстро и главное качественно».</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 9: FINAL ACCENT BANNER -->
+    <section class="section reveal" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner">
+          <h2 class="cta-banner-title">Запишитесь на бесплатный замер</h2>
+          <p class="cta-banner-sub">Работаем ежедневно с 9:00 до 20:00 по всему Ярославлю. Привезём каталог полотен, профилей и светильников.</p>
+
+          <form id="bannerForm" novalidate>
+            <div class="cta-banner-fields grid-safe">
+              <div class="field-wrap">
+                <input type="tel" class="input-field js-phone-input" id="bannerPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel" aria-label="Телефон">
+                <span class="field-error">Введите полный номер телефона</span>
+              </div>
+
+              <div class="field-wrap">
+                <input type="text" class="input-field js-name-input" id="bannerName" maxlength="35" placeholder="Как вас зовут" autocomplete="name" aria-label="Как вас зовут">
+                <span class="field-error">Укажите ваше имя</span>
+              </div>
+
+              <div class="field-wrap">
+                <input type="text" class="input-field" id="bannerDate" maxlength="40" placeholder="Удобная дата (необязательно)" aria-label="Удобная дата">
+              </div>
+
+              <button type="submit" class="btn btn-lg btn-white">
+                <span>Отправить заявку в ВК</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </button>
+            </div>
+
+            <div class="consent-wrap">
+              <label class="consent-label">
+                <input type="checkbox" class="consent-checkbox js-consent-input">
+                <span>Соглашаюсь с <button type="button" class="policy-trigger" data-open-policy>условиями обработки персональных данных</button></span>
+              </label>
+              <span class="field-error">Подтвердите согласие на обработку данных</span>
+            </div>
+
+            <div class="security-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>Персональные данные защищены и не передаются третьим лицам</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 10: FAQ ACCORDION -->
+    <section class="section section-light reveal" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Частые вопросы о натяжных потолках</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Можно ли устанавливать потолки, если обои уже поклеены?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p class="faq-answer">Да, монтаж можно выполнять после поклейки обоев и укладки напольного покрытия. Мы используем перфораторы с пылесборниками и защищаем стены, поэтому отделка остаётся чистой.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Чем теневой профиль лучше обычной резиновой вставки?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p class="faq-answer">Теневой профиль формирует ровный чёрный зазор 6 мм по периметру без пластикового плинтуса. Потолок визуально «парит» и выглядит как современная архитектурная конструкция из гипсокартона.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Сколько времени занимает замер и установка потолка?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p class="faq-answer">Замер с демонстрацией каталога и расчётом точной сметы занимает 30–40 минут. Монтаж стандартной комнаты длится от 3–4 часов, а при сложных трековых системах или всей квартире — 1–2 дня.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Как фиксируется цена и есть ли гарантия?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p class="faq-answer">После замера мы составляем детальную смету и фиксируем итоговую сумму в официальном договоре. Она не меняется в процессе монтажа. Мы используем только сертифицированные полотна (Германия, Китай, Россия), а гарантия на полотна и работы по официальному договору составляет до 10 лет.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BLOCK 11: FOOTER -->
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid grid-safe">
+        <div>
+          <div class="footer-brand">КРЕАТИВ ПОТОЛКИ</div>
+          <p class="footer-desc">Установка современных натяжных потолков, теневых профилей и трекового освещения в Ярославле. Выезд замерщика по всему городу.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Разделы</h3>
+          <ul class="footer-links">
+            <li><a href="#catalog">Каталог</a></li>
+            <li><a href="#works">Наши работы</a></li>
+            <li><a href="#prices">Услуги и цены</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Направления</h3>
+          <ul class="footer-links">
+            <li><a href="#catalog">ПВХ потолки</a></li>
+            <li><a href="#prices">Теневое примыкание</a></li>
+            <li><a href="#prices">Магнитные треки</a></li>
+            <li><a href="#works">Световые линии</a></li>
+            <li><a href="#works">Скрытые карнизы</a></li>
+            <li><a href="#prices">Тихие стены</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Контакты и соцсети</h3>
+          <a href="tel:+79622067032" class="footer-phone tabular">+7 (962) 206-70-32</a>
+          <div class="footer-btns">
+            <button type="button" class="btn btn-orange" data-open-modal="callback">Перезвоните мне</button>
+            <a href="https://vk.ru/im?sel=-179693883" target="_blank" rel="noopener noreferrer" class="btn btn-footer-dark">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              <span>Написать во ВКонтакте</span>
+            </a>
+            <a href="https://yandex.ru/maps/?text=Креатив+Потолки+Ярославль" target="_blank" rel="noopener noreferrer" class="btn btn-footer-dark">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Перейти на Яндекс Карты</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 КРЕАТИВ ПОТОЛКИ • ИП Крошкин Дмитрий Васильевич • ИНН 760411042371, г. Ярославль</span>
+        <button type="button" class="policy-trigger" data-open-policy>Политика обработки персональных данных</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: LEAD / CALLBACK -->
+  <div class="modal" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h2 class="modal-title" id="leadModalTitle">Запись на бесплатный замер</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Закрыть окно">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-context" id="modalContext"></div>
+
+      <form class="modal-form" id="modalForm" novalidate>
+        <div class="field-wrap">
+          <input type="text" class="input-field js-name-input" id="modalName" maxlength="35" placeholder="Как вас зовут" autocomplete="name" aria-label="Как вас зовут">
+          <span class="field-error">Укажите ваше имя</span>
+        </div>
+
+        <div class="field-wrap">
+          <input type="tel" class="input-field js-phone-input" id="modalPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel" aria-label="Номер телефона">
+          <span class="field-error">Введите полный номер телефона</span>
+        </div>
+
+        <div class="field-wrap" id="modalDateWrap">
+          <input type="text" class="input-field" id="modalDate" maxlength="40" placeholder="Удобная дата (необязательно)" aria-label="Удобная дата">
+        </div>
+
+        <div class="consent-wrap">
+          <label class="consent-label">
+            <input type="checkbox" class="consent-checkbox js-consent-input">
+            <span>Соглашаюсь с <button type="button" class="policy-trigger" data-open-policy>условиями обработки персональных данных</button></span>
+          </label>
+          <span class="field-error">Подтвердите согласие на обработку данных</span>
+        </div>
+
+        <div class="modal-lock">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--blue-deep);">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>Персональные данные защищены и не передаются третьим лицам</span>
+        </div>
+
+        <button type="submit" class="btn btn-lg btn-orange">
+          <span>Отправить заявку в ВК</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: PRIVACY POLICY -->
+  <div class="modal" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyModalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h2 class="modal-title" id="policyModalTitle">Политика обработки персональных данных</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Закрыть окно">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div style="font-size:15px;color:var(--text-muted);line-height:1.6;">
+        <p style="margin-top:0;">Настоящим пользователь подтверждает согласие на обработку персональных данных (имя, контактный номер телефона, параметры расчёта) ИП Крошкин Дмитрий Васильевич (ИНН 760411042371, «КРЕАТИВ ПОТОЛКИ», г. Ярославль).</p>
+        <p>Персональные данные используются исключительно для связи с пользователем по оставленной заявке, консультации, согласования даты бесплатного замера и подготовки сметы.</p>
+        <p style="margin-bottom:0;">Данные не передаются третьим лицам и не используются для рассылки рекламных сообщений без согласия клиента.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:#4ADE80;">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastText">Заявка скопирована — просто нажмите «Вставить» в чате ВК</span>
+  </div>
+
+  <!-- COOKIE BANNER -->
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Уведомление о cookie">
+    <p class="cookie-text">Мы используем файлы cookie для корректной работы сайта</p>
+    <button type="button" class="btn btn-blue cookie-btn" id="cookieAcceptBtn">Принять</button>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var VK_URL = 'https://vk.ru/im?sel=-179693883';
+
+      // ==========================================
+      // 1. SCROLL REVEAL WITH 700ms FALLBACK
+      // ==========================================
+      var revealEls = document.querySelectorAll('.reveal');
+      function showReveal(el) {
+        el.classList.add('is-visible');
+      }
+
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              showReveal(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(showReveal);
+      }
+
+      setTimeout(function () {
+        revealEls.forEach(showReveal);
+      }, 700);
+
+      // ==========================================
+      // 2. MOBILE DRAWER
+      // ==========================================
+      var burgerBtn = document.getElementById('burgerBtn');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      var drawerClose = document.getElementById('drawerClose');
+      var drawerBackdrop = document.getElementById('drawerBackdrop');
+
+      function setDrawer(open) {
+        mobileDrawer.classList.toggle('is-open', open);
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+        burgerBtn.setAttribute('aria-expanded', String(open));
+      }
+
+      burgerBtn.addEventListener('click', function () { setDrawer(true); });
+      drawerClose.addEventListener('click', function () { setDrawer(false); });
+      drawerBackdrop.addEventListener('click', function () { setDrawer(false); });
+      mobileDrawer.querySelectorAll('a, button[data-open-modal]').forEach(function (item) {
+        item.addEventListener('click', function () { setDrawer(false); });
+      });
+
+      // ==========================================
+      // 3. CALCULATOR & TARIFF PREFILL
+      // ==========================================
+      var calcState = {
+        area: 18,
+        lights: 6,
+        track: 0,
+        lightLines: 0,
+        material: 'matte',
+        profile: 'standard'
+      };
+
+      var calcLimits = {
+        area: { min: 5, max: 150 },
+        lights: { min: 0, max: 50 },
+        track: { min: 0, max: 30 },
+        lightLines: { min: 0, max: 30 }
+      };
+
+      var materialPrices = {
+        matte: { price: 650, label: 'Матовый ПВХ' },
+        satin_gloss: { price: 700, label: 'Сатиновый / глянцевый ПВХ' }
+      };
+
+      var profilePrices = {
+        standard: { price: 0, label: 'Стандарт' },
+        shadow_pvc: { price: 700, label: 'Теневой ПВХ' },
+        shadow_alu: { price: 1300, label: 'Теневой алюминий' }
+      };
+
+      var calcAreaVal = document.getElementById('calcAreaVal');
+      var calcLightsVal = document.getElementById('calcLightsVal');
+      var calcTrackVal = document.getElementById('calcTrackVal');
+      var calcLightLinesVal = document.getElementById('calcLightLinesVal');
+      var calcPerimeterHint = document.getElementById('calcPerimeterHint');
+      var calcTotalSum = document.getElementById('calcTotalSum');
+
+      function formatRub(num) {
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽';
+      }
+
+      function computeCalcTotal() {
+        var perimeter = Math.round(4 * Math.sqrt(calcState.area));
+        var matCost = calcState.area * materialPrices[calcState.material].price;
+        var profCost = perimeter * profilePrices[calcState.profile].price;
+        var lightsCost = calcState.lights * 600;
+        var trackCost = calcState.track * 2700;
+        var lightLinesCost = calcState.lightLines * 2700;
+        return {
+          perimeter: perimeter,
+          total: matCost + profCost + lightsCost + trackCost + lightLinesCost
+        };
+      }
+
+      function renderCalculator() {
+        calcAreaVal.textContent = calcState.area;
+        calcLightsVal.textContent = calcState.lights;
+        calcTrackVal.textContent = calcState.track;
+        calcLightLinesVal.textContent = calcState.lightLines;
+
+        var res = computeCalcTotal();
+        calcPerimeterHint.textContent = '(периметр ~ ' + res.perimeter + ' м.п.)';
+        calcTotalSum.textContent = formatRub(res.total);
+
+        document.querySelectorAll('[data-calc-material]').forEach(function (b) {
+          b.classList.toggle('is-active', b.getAttribute('data-calc-material') === calcState.material);
+        });
+        document.querySelectorAll('[data-calc-profile]').forEach(function (b) {
+          b.classList.toggle('is-active', b.getAttribute('data-calc-profile') === calcState.profile);
+        });
+      }
+
+      document.querySelectorAll('[data-counter]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-counter');
+          var step = parseInt(btn.getAttribute('data-step'), 10);
+          var lim = calcLimits[key];
+          var next = calcState[key] + step;
+          if (next < lim.min) next = lim.min;
+          if (next > lim.max) next = lim.max;
+          calcState[key] = next;
+          renderCalculator();
+        });
+      });
+
+      document.querySelectorAll('[data-calc-material]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          calcState.material = btn.getAttribute('data-calc-material');
+          renderCalculator();
+        });
+      });
+
+      document.querySelectorAll('[data-calc-profile]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          calcState.profile = btn.getAttribute('data-calc-profile');
+          renderCalculator();
+        });
+      });
+
+      document.querySelectorAll('[data-select-tariff]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tariff = btn.getAttribute('data-select-tariff');
+          if (tariff === 'pvc-standard') {
+            calcState.material = 'matte';
+            calcState.profile = 'standard';
+          } else if (tariff === 'shadow-pvc') {
+            calcState.material = 'matte';
+            calcState.profile = 'shadow_pvc';
+          } else if (tariff === 'lines-track') {
+            calcState.material = 'satin_gloss';
+            calcState.profile = 'shadow_alu';
+            if (calcState.lightLines === 0 && calcState.track === 0) {
+              calcState.lightLines = 4;
+            }
+          }
+          renderCalculator();
+          document.getElementById('calculator').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      renderCalculator();
+
+      // ==========================================
+      // 4. FAQ ACCORDION
+      // ==========================================
+      document.querySelectorAll('.faq-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var item = trigger.closest('.faq-item');
+          var isOpen = item.classList.contains('is-open');
+          item.classList.toggle('is-open', !isOpen);
+          trigger.setAttribute('aria-expanded', String(!isOpen));
+        });
+      });
+
+      // ==========================================
+      // 5. MODALS & COOKIE BANNER
+      // ==========================================
+      var leadModal = document.getElementById('leadModal');
+      var leadModalTitle = document.getElementById('leadModalTitle');
+      var modalContextEl = document.getElementById('modalContext');
+      var modalDateWrap = document.getElementById('modalDateWrap');
+      var modalDateInput = document.getElementById('modalDate');
+      var policyModal = document.getElementById('policyModal');
+      var activeModalContextText = '';
+
+      function openLeadModal(mode, contextText) {
+        var isCallback = mode === 'callback';
+        leadModalTitle.textContent = isCallback ? 'Перезвоните мне' : 'Запись на бесплатный замер';
+        modalDateWrap.style.display = isCallback ? 'none' : 'flex';
+        activeModalContextText = contextText || '';
+        if (activeModalContextText) {
+          modalContextEl.textContent = activeModalContextText;
+          modalContextEl.classList.add('is-visible');
+        } else {
+          modalContextEl.textContent = '';
+          modalContextEl.classList.remove('is-visible');
+        }
+        leadModal.classList.add('is-open');
+        leadModal.setAttribute('aria-hidden', 'false');
+      }
+
+      function closeAllModals() {
+        document.querySelectorAll('.modal').forEach(function (m) {
+          m.classList.remove('is-open');
+          m.setAttribute('aria-hidden', 'true');
+        });
+      }
+
+      document.querySelectorAll('[data-open-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openLeadModal(btn.getAttribute('data-open-modal'), btn.getAttribute('data-context') || '');
+        });
+      });
+
+      document.querySelectorAll('[data-open-policy]').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          policyModal.classList.add('is-open');
+          policyModal.setAttribute('aria-hidden', 'false');
+        });
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach(function (el) {
+        el.addEventListener('click', closeAllModals);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeAllModals();
+          setDrawer(false);
+        }
+      });
+
+      // Cookie Banner
+      var cookieBanner = document.getElementById('cookieBanner');
+      var cookieAcceptBtn = document.getElementById('cookieAcceptBtn');
+      try {
+        if (!localStorage.getItem('kreativ_cookie_accepted')) {
+          cookieBanner.classList.add('is-visible');
+        }
+      } catch (err) {
+        cookieBanner.classList.add('is-visible');
+      }
+
+      cookieAcceptBtn.addEventListener('click', function () {
+        cookieBanner.classList.remove('is-visible');
+        try {
+          localStorage.setItem('kreativ_cookie_accepted', '1');
+        } catch (err) {}
+      });
+
+      // ==========================================
+      // 6. STRICT INPUT MASKS & FORM VALIDATION
+      // ==========================================
+      function formatPhoneDigits(raw) {
+        var digits = raw.replace(/\D/g, '');
+        if (!digits) return '';
+        if (digits[0] === '8' || digits[0] === '7') {
+          digits = '7' + digits.slice(1);
+        } else {
+          digits = '7' + digits;
+        }
+        digits = digits.slice(0, 11);
+
+        var out = '+7';
+        if (digits.length > 1) out += ' (' + digits.slice(1, 4);
+        if (digits.length >= 4) out += ')';
+        if (digits.length > 4) out += ' ' + digits.slice(4, 7);
+        if (digits.length > 7) out += '-' + digits.slice(7, 9);
+        if (digits.length > 9) out += '-' + digits.slice(9, 11);
+        return out;
+      }
+
+      function getPhoneDigits(val) {
+        return val.replace(/\D/g, '');
+      }
+
+      document.querySelectorAll('.js-phone-input').forEach(function (input) {
+        input.addEventListener('keydown', function (e) {
+          if (e.key !== 'Backspace') return;
+          var pos = input.selectionStart;
+          if (pos !== input.selectionEnd || pos === null || pos === 0) return;
+
+          var val = input.value;
+          var prevChar = val[pos - 1];
+          if (/\D/.test(prevChar)) {
+            e.preventDefault();
+            if (pos <= 4) {
+              input.value = '';
+              clearFieldError(input);
+              return;
+            }
+            var idx = pos - 1;
+            while (idx > 0 && /\D/.test(val[idx - 1])) {
+              idx--;
+            }
+            if (idx > 0) {
+              var nextRaw = val.slice(0, idx - 1) + val.slice(pos);
+              var digits = getPhoneDigits(nextRaw);
+              input.value = digits.length <= 1 ? '' : formatPhoneDigits(nextRaw);
+            } else {
+              input.value = '';
+            }
+            clearFieldError(input);
+          }
+        });
+
+        input.addEventListener('input', function () {
+          var digits = getPhoneDigits(input.value);
+          input.value = digits.length === 0 ? '' : formatPhoneDigits(input.value);
+          clearFieldError(input);
+        });
+
+        input.addEventListener('focus', function () {
+          if (!input.value) {
+            input.value = '+7 (';
+          }
+        });
+
+        input.addEventListener('blur', function () {
+          if (input.value === '+7 (' || input.value === '+7') {
+            input.value = '';
+          }
+        });
+      });
+
+      document.querySelectorAll('.js-name-input').forEach(function (input) {
+        input.addEventListener('input', function () {
+          var cleaned = input.value.replace(/[^a-zA-Zа-яА-ЯёЁ\s-]/g, '').slice(0, 35);
+          if (input.value !== cleaned) {
+            input.value = cleaned;
+          }
+          clearFieldError(input);
+        });
+      });
+
+      document.querySelectorAll('.js-consent-input').forEach(function (cb) {
+        cb.addEventListener('change', function () {
+          var wrap = cb.closest('.consent-wrap');
+          var label = cb.closest('.consent-label');
+          var err = wrap.querySelector('.field-error');
+          if (cb.checked) {
+            label.classList.remove('is-error');
+            err.classList.remove('is-visible');
+          }
+        });
+      });
+
+      function showFieldError(input) {
+        input.classList.add('is-error');
+        var err = input.closest('.field-wrap').querySelector('.field-error');
+        if (err) err.classList.add('is-visible');
+      }
+
+      function clearFieldError(input) {
+        input.classList.remove('is-error');
+        var err = input.closest('.field-wrap').querySelector('.field-error');
+        if (err) err.classList.remove('is-visible');
+      }
+
+      function validatePhone(input) {
+        var digits = getPhoneDigits(input.value);
+        if (digits.length !== 11) {
+          showFieldError(input);
+          return false;
+        }
+        clearFieldError(input);
+        return true;
+      }
+
+      function validateName(input) {
+        var val = input.value.trim();
+        if (!val) {
+          showFieldError(input);
+          return false;
+        }
+        clearFieldError(input);
+        return true;
+      }
+
+      function validateConsent(form) {
+        var cb = form.querySelector('.js-consent-input');
+        var wrap = cb.closest('.consent-wrap');
+        var label = cb.closest('.consent-label');
+        var err = wrap.querySelector('.field-error');
+        if (!cb.checked) {
+          label.classList.add('is-error');
+          err.classList.add('is-visible');
+          return false;
+        }
+        label.classList.remove('is-error');
+        err.classList.remove('is-visible');
+        return true;
+      }
+
+      // ==========================================
+      // 7. CLIPBOARD & VK REDIRECT
+      // ==========================================
+      var toastEl = document.getElementById('toast');
+      var toastTimer = null;
+
+      function showToast(msg) {
+        document.getElementById('toastText').textContent = msg;
+        toastEl.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('is-visible');
+        }, 4500);
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text).catch(function () {
+            fallbackCopy(text);
+          });
+        }
+        fallbackCopy(text);
+        return Promise.resolve();
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      function submitToVK(messageText) {
+        copyText(messageText).finally(function () {
+          showToast('Заявка скопирована — просто нажмите «Вставить» в чате ВК');
+          setTimeout(function () {
+            window.open(VK_URL, '_blank', 'noopener,noreferrer');
+          }, 600);
+        });
+      }
+
+      // Calculator Form Submit
+      document.getElementById('calcForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var phoneInput = document.getElementById('calcPhone');
+        var okPhone = validatePhone(phoneInput);
+        var okConsent = validateConsent(this);
+        if (!okPhone || !okConsent) return;
+
+        var res = computeCalcTotal();
+        var msg = [
+          'Здравствуйте! Заявка с калькулятора (КРЕАТИВ ПОТОЛКИ, Ярославль):',
+          'Телефон: ' + phoneInput.value,
+          'Площадь: ' + calcState.area + ' м² (периметр ~ ' + res.perimeter + ' м.п.)',
+          'Материал: ' + materialPrices[calcState.material].label,
+          'Профиль: ' + profilePrices[calcState.profile].label,
+          'Светильники: ' + calcState.lights + ' шт.',
+          'Магнитный трек: ' + calcState.track + ' м.п.',
+          'Световые линии: ' + calcState.lightLines + ' м.п.',
+          'Предварительный расчёт: ' + formatRub(res.total)
+        ].join('\n');
+
+        submitToVK(msg);
+      });
+
+      // Banner Form Submit
+      document.getElementById('bannerForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var phoneInput = document.getElementById('bannerPhone');
+        var nameInput = document.getElementById('bannerName');
+        var dateInput = document.getElementById('bannerDate');
+
+        var okPhone = validatePhone(phoneInput);
+        var okName = validateName(nameInput);
+        var okConsent = validateConsent(this);
+        if (!okPhone || !okName || !okConsent) return;
+
+        var lines = [
+          'Здравствуйте! Запись на бесплатный замер (КРЕАТИВ ПОТОЛКИ, Ярославль):',
+          'Имя: ' + nameInput.value.trim(),
+          'Телефон: ' + phoneInput.value
+        ];
+        if (dateInput.value.trim()) {
+          lines.push('Удобная дата: ' + dateInput.value.trim());
+        }
+        submitToVK(lines.join('\n'));
+      });
+
+      // Modal Form Submit
+      document.getElementById('modalForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameInput = document.getElementById('modalName');
+        var phoneInput = document.getElementById('modalPhone');
+
+        var okName = validateName(nameInput);
+        var okPhone = validatePhone(phoneInput);
+        var okConsent = validateConsent(this);
+        if (!okName || !okPhone || !okConsent) return;
+
+        var lines = [
+          'Здравствуйте! ' + leadModalTitle.textContent + ' (КРЕАТИВ ПОТОЛКИ, Ярославль):',
+          'Имя: ' + nameInput.value.trim(),
+          'Телефон: ' + phoneInput.value
+        ];
+        if (modalDateWrap.style.display !== 'none' && modalDateInput.value.trim()) {
+          lines.push('Удобная дата: ' + modalDateInput.value.trim());
+        }
+        if (activeModalContextText) {
+          lines.push(activeModalContextText);
+        }
+        closeAllModals();
+        submitToVK(lines.join('\n'));
+      });
+    })();
+  </script>
+</body>
+</html>
