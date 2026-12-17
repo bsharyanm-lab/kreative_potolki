@@ -322,6 +322,24 @@
       }
     }
 
+    .quick-call { display: none; }
+
+    @media (max-width: 639.98px) {
+      .quick-call {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        background: #edf4ff;
+        color: var(--blue-deep);
+        border-radius: var(--radius);
+      }
+      .header-inner, .header-actions { gap: 8px; }
+      .header-inner .brand { flex-shrink: 1; }
+      .brand-name { font-size: clamp(14px, 4.4vw, 17px); }
+    }
+
     /* Mobile Drawer */
     .mobile-drawer {
       position: fixed;
@@ -486,8 +504,29 @@
       color: #7C2D12;
     }
 
+    .hero-subtitle {
+      margin: 0 0 20px;
+      color: var(--text-muted);
+      line-height: 1.4;
+      text-wrap: balance;
+    }
+
+    .hero-cta-group .btn-outline {
+      color: var(--blue-deep);
+      background: transparent;
+      border: 1px solid #bcc9d8;
+      box-shadow: none;
+      font-weight: 500;
+    }
+
+    .hero-cta-group .btn-outline:hover {
+      background: #eff5fb;
+      border-color: var(--blue-deep);
+    }
+
     .hero-title {
-      margin: 0 0 22px;
+      margin: 0 0 8px;
+      text-wrap: balance;
       font-size: clamp(28px, 3.8vw, 42px);
       font-weight: 700;
       line-height: 1.15;
@@ -1812,17 +1851,10 @@
 
     /* Cookie Banner */
     .cookie-banner {
-      position: fixed;
-      right: 16px;
-      bottom: 16px;
-      z-index: 100;
-      max-width: 370px;
-      width: calc(100vw - 32px);
-      background: #FFFFFF;
-      border: 1px solid var(--border);
+      margin: -8px 0 20px;
+      padding: 8px 12px;
+      background: #f5f7fa;
       border-radius: var(--radius);
-      padding: 16px;
-      box-shadow: var(--shadow-md);
       display: none;
       align-items: center;
       justify-content: space-between;
@@ -1868,6 +1900,11 @@
       <div class="header-actions">
         <a href="tel:+79622067032" class="header-phone tabular">+7 (962) 206-70-32</a>
         <button type="button" class="btn btn-orange header-callback-btn" data-open-modal="callback">Перезвоните мне</button>
+        <a class="quick-call" href="tel:+79622067032" aria-label="Позвонить по номеру +7 (962) 206-70-32">
+          <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2Z"/>
+          </svg>
+        </a>
         <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -1926,19 +1963,26 @@
                 </svg>
               </div>
               <div>
-                <div class="hero-offer-title">Бесплатный замер + <span>подарочный сертификат до 3 000 ₽</span></div>
-                <div class="hero-offer-sub">Приедем с чемоданом образцов (профили, каталоги полотен и светильники)</div>
+                <div class="hero-offer-title"><span>Сертификат до 3 000 ₽</span></div>
+                <div class="hero-offer-sub">Привезём образцы на замер</div>
               </div>
             </div>
 
-            <h1 class="hero-title">Натяжные потолки, теневые профили и трековое освещение</h1>
+            <h1 class="hero-title">Натяжные потолки в Ярославле</h1>
+            <p class="hero-subtitle">Теневые профили и трековое освещение</p>
 
             <div class="hero-cta-group">
               <button type="button" class="btn btn-lg btn-orange" data-open-modal="measure">
-                <span>Записаться на замер</span>
+                <span>Бесплатный замер</span>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
               </button>
               <a href="#calculator" class="btn btn-lg btn-outline">Рассчитать стоимость</a>
+            </div>
+
+            <!-- COOKIE BANNER -->
+            <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Уведомление о cookie">
+              <p class="cookie-text">Используем cookie для работы сайта</p>
+              <button type="button" class="btn btn-outline cookie-btn" id="cookieAcceptBtn">Принять</button>
             </div>
 
             <div class="hero-benefits grid-safe">
@@ -2673,12 +2717,6 @@
       <polyline points="20 6 9 17 4 12"></polyline>
     </svg>
     <span id="toastText">Заявка скопирована — просто нажмите «Вставить» в чате ВК</span>
-  </div>
-
-  <!-- COOKIE BANNER -->
-  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Уведомление о cookie">
-    <p class="cookie-text">Мы используем файлы cookie для корректной работы сайта</p>
-    <button type="button" class="btn btn-blue cookie-btn" id="cookieAcceptBtn">Принять</button>
   </div>
 
   <script>
